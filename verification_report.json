@@ -1,0 +1,62 @@
+[
+  {
+    "name": "DealCloud",
+    "status": "verified",
+    "notes": "Confirmed OAuth2 client-credentials flow, admin/Platform-Manager gating, and the newly announced MCP server preview (July 2026) directly against api.docs.dealcloud.com."
+  },
+  {
+    "name": "fanbasis",
+    "status": "verified",
+    "notes": "Confirmed self-serve API-key auth, sandbox environment, and official Node SDK against dev-docs.fanbasis.com / apidocs.fan. Initial search surfaced an unrelated 'Fanbase.io' crypto product with a similar name -- human disambiguation required."
+  },
+  {
+    "name": "Pylon",
+    "status": "verified",
+    "notes": "Confirmed Bearer-token REST API and native MCP server (OAuth-only, no API-key MCP auth yet) against docs.usepylon.com."
+  },
+  {
+    "name": "Waterfall.io",
+    "status": "verified",
+    "notes": "Confirmed self-serve API-key auth and free-to-start pricing against waterfall.io and docs.waterfall.to."
+  },
+  {
+    "name": "iPayX",
+    "status": "verified",
+    "notes": "Confirmed this is an MCP-first FX-audit tool, not a payments gateway -- ships as @ipayx/mcp-fx-audit, works keyless for baseline features. Name collision with unrelated 'iPay'/'iPaymu'/'IPAY' payment gateways required human disambiguation."
+  },
+  {
+    "name": "Paygent Connect",
+    "status": "verified",
+    "notes": "Confirmed as a white-label gateway on NMI's platform; inherited NMI's merchant-underwriting gate. No distinct public docs found under the 'Paygent Connect' brand name itself -- treated as partner-gated by inheritance, flagged medium confidence."
+  },
+  {
+    "name": "Devin",
+    "status": "verified",
+    "notes": "Confirmed REST API v3 + native MCP server (mcp.devin.ai) against docs.devin.ai. Confirmed no free tier for API keys -- paid product only."
+  },
+  {
+    "name": "GoHighLevel",
+    "status": "verified",
+    "notes": "Confirmed migration from legacy API keys to OAuth2-only (API v2) and that some scopes (Agency-level tokens) require the Agency Pro plan, against marketplace.gohighlevel.com/docs."
+  },
+  {
+    "name": "Linear",
+    "status": "verified",
+    "notes": "Confirmed GraphQL-only, no REST API, directly quoted in Linear's own docs ('Linear does not currently offer a REST API')."
+  },
+  {
+    "name": "Ahrefs",
+    "status": "revised",
+    "diffs": {
+      "gate": [
+        "Gated - API requires a paid Ahrefs subscription with API credits (no free tier)",
+        "Gated - no free tier; API v3 requires Lite plan ($129/mo) or higher, sharing a monthly unit budget with the MCP server"
+      ],
+      "mcp": [
+        "None official found",
+        "Native (Ahrefs MCP server, shares the same paid unit budget)"
+      ]
+    },
+    "notes": "MATERIAL CORRECTION: first pass (trained-knowledge default) assumed Enterprise-only API access, which was accurate historically but Ahrefs opened API v3 to all paid tiers (Lite+) in 2026. Also missed the native MCP server on first pass. Both fixed after live doc check."
+  }
+]

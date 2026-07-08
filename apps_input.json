@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Salesforce",
+    "hint": "developer.salesforce.com"
+  },
+  {
+    "name": "HubSpot",
+    "hint": "developers.hubspot.com"
+  },
+  {
+    "name": "Pipedrive",
+    "hint": "developers.pipedrive.com"
+  },
+  {
+    "name": "Attio",
+    "hint": "developers.attio.com"
+  },
+  {
+    "name": "Twenty",
+    "hint": "twenty.com / github.com/twentyhq/twenty"
+  },
+  {
+    "name": "Podio",
+    "hint": "developers.podio.com"
+  },
+  {
+    "name": "Zoho CRM",
+    "hint": "zoho.com/crm/developer"
+  },
+  {
+    "name": "Close",
+    "hint": "developer.close.com"
+  },
+  {
+    "name": "Copper",
+    "hint": "developer.copper.com"
+  },
+  {
+    "name": "DealCloud",
+    "hint": "api.docs.dealcloud.com"
+  },
+  {
+    "name": "Zendesk",
+    "hint": "developer.zendesk.com"
+  },
+  {
+    "name": "Intercom",
+    "hint": "developers.intercom.com"
+  },
+  {
+    "name": "Freshdesk",
+    "hint": "developers.freshdesk.com"
+  },
+  {
+    "name": "Front",
+    "hint": "dev.frontapp.com"
+  },
+  {
+    "name": "Pylon",
+    "hint": "docs.usepylon.com"
+  },
+  {
+    "name": "LiveAgent",
+    "hint": "developers.liveagent.com"
+  },
+  {
+    "name": "Plain",
+    "hint": "www.plain.com/docs"
+  },
+  {
+    "name": "Help Scout",
+    "hint": "developer.helpscout.com"
+  },
+  {
+    "name": "Gorgias",
+    "hint": "developers.gorgias.com"
+  },
+  {
+    "name": "Gladly",
+    "hint": "developer.gladly.com (login-gated)"
+  },
+  {
+    "name": "Slack",
+    "hint": "api.slack.com"
+  },
+  {
+    "name": "Twilio",
+    "hint": "www.twilio.com/docs"
+  },
+  {
+    "name": "Zoho Cliq",
+    "hint": "www.zoho.com/cliq/help/api"
+  },
+  {
+    "name": "Lark (Larksuite)",
+    "hint": "open.larksuite.com"
+  },
+  {
+    "name": "Pumble",
+    "hint": "pumble.com/help"
+  },
+  {
+    "name": "Discord",
+    "hint": "discord.com/developers/docs"
+  },
+  {
+    "name": "Telegram",
+    "hint": "core.telegram.org"
+  },
+  {
+    "name": "WhatsApp Business",
+    "hint": "developers.facebook.com/docs/whatsapp"
+  },
+  {
+    "name": "Aircall",
+    "hint": "developer.aircall.io"
+  },
+  {
+    "name": "Vonage",
+    "hint": "developer.vonage.com"
+  },
+  {
+    "name": "Google Ads",
+    "hint": "developers.google.com/google-ads"
+  },
+  {
+    "name": "Meta Ads",
+    "hint": "developers.facebook.com/docs/marketing-apis"
+  },
+  {
+    "name": "LinkedIn Ads",
+    "hint": "learn.microsoft.com/linkedin/marketing"
+  },
+  {
+    "name": "GoHighLevel",
+    "hint": "marketplace.gohighlevel.com/docs"
+  },
+  {
+    "name": "Mailchimp",
+    "hint": "mailchimp.com/developer"
+  },
+  {
+    "name": "Klaviyo",
+    "hint": "developers.klaviyo.com"
+  },
+  {
+    "name": "systeme.io",
+    "hint": "systeme.io API docs (developer.systeme.io)"
+  },
+  {
+    "name": "Pinterest",
+    "hint": "developers.pinterest.com"
+  },
+  {
+    "name": "Threads (Meta)",
+    "hint": "developers.facebook.com/docs/threads"
+  },
+  {
+    "name": "SendGrid",
+    "hint": "www.twilio.com/docs/sendgrid"
+  },
+  {
+    "name": "Shopify",
+    "hint": "shopify.dev"
+  },
+  {
+    "name": "WooCommerce",
+    "hint": "woocommerce.com/document/woocommerce-rest-api"
+  },
+  {
+    "name": "BigCommerce",
+    "hint": "developer.bigcommerce.com"
+  },
+  {
+    "name": "Salesforce Commerce Cloud",
+    "hint": "developer.salesforce.com/docs/commerce"
+  },
+  {
+    "name": "Magento (Adobe Commerce)",
+    "hint": "developer.adobe.com/commerce"
+  },
+  {
+    "name": "Squarespace",
+    "hint": "developers.squarespace.com"
+  },
+  {
+    "name": "Ecwid",
+    "hint": "api-docs.ecwid.com"
+  },
+  {
+    "name": "Gumroad",
+    "hint": "gumroad.com/api"
+  },
+  {
+    "name": "Amazon Selling Partner API",
+    "hint": "developer-docs.amazon.com/sp-api"
+  },
+  {
+    "name": "fanbasis",
+    "hint": "dev-docs.fanbasis.com / apidocs.fan"
+  },
+  {
+    "name": "DataForSEO",
+    "hint": "docs.dataforseo.com"
+  },
+  {
+    "name": "SE Ranking",
+    "hint": "seranking.com/api"
+  },
+  {
+    "name": "Ahrefs",
+    "hint": "help.ahrefs.com/en/articles/6559232-about-api-v3"
+  },
+  {
+    "name": "MrScraper",
+    "hint": "docs.mrscraper.com"
+  },
+  {
+    "name": "Apify",
+    "hint": "docs.apify.com"
+  },
+  {
+    "name": "Firecrawl",
+    "hint": "firecrawl.dev/docs"
+  },
+  {
+    "name": "Bright Data",
+    "hint": "brightdata.com/products/mcp"
+  },
+  {
+    "name": "Sherlock",
+    "hint": "github.com/sherlock-project/sherlock"
+  },
+  {
+    "name": "Waterfall.io",
+    "hint": "waterfall.io / docs.waterfall.to"
+  },
+  {
+    "name": "Clay",
+    "hint": "www.clay.com/university/api"
+  },
+  {
+    "name": "GitHub",
+    "hint": "docs.github.com/rest"
+  },
+  {
+    "name": "Vercel",
+    "hint": "vercel.com/docs/rest-api"
+  },
+  {
+    "name": "Netlify",
+    "hint": "docs.netlify.com/api"
+  },
+  {
+    "name": "Cloudflare",
+    "hint": "developers.cloudflare.com/api"
+  },
+  {
+    "name": "Supabase",
+    "hint": "supabase.com/docs"
+  },
+  {
+    "name": "Neo4j",
+    "hint": "neo4j.com/docs / neo4j.com/docs/aura/api"
+  },
+  {
+    "name": "Snowflake",
+    "hint": "docs.snowflake.com"
+  },
+  {
+    "name": "MongoDB Atlas",
+    "hint": "mongodb.com/docs/atlas/api"
+  },
+  {
+    "name": "Datadog",
+    "hint": "docs.datadoghq.com/api"
+  },
+  {
+    "name": "Sentry",
+    "hint": "docs.sentry.io/api"
+  },
+  {
+    "name": "Notion",
+    "hint": "developers.notion.com"
+  },
+  {
+    "name": "Airtable",
+    "hint": "airtable.com/developers"
+  },
+  {
+    "name": "Linear",
+    "hint": "developers.linear.app / linear.app/docs/customer-requests"
+  },
+  {
+    "name": "Jira",
+    "hint": "developer.atlassian.com"
+  },
+  {
+    "name": "Asana",
+    "hint": "developers.asana.com"
+  },
+  {
+    "name": "Monday.com",
+    "hint": "developer.monday.com"
+  },
+  {
+    "name": "ClickUp",
+    "hint": "clickup.com/api"
+  },
+  {
+    "name": "Coda",
+    "hint": "coda.io/developers"
+  },
+  {
+    "name": "Smartsheet",
+    "hint": "smartsheet.com/developers"
+  },
+  {
+    "name": "Harvest",
+    "hint": "help.getharvest.com/api-v2"
+  },
+  {
+    "name": "Stripe",
+    "hint": "stripe.com/docs/api"
+  },
+  {
+    "name": "Plaid",
+    "hint": "plaid.com/docs"
+  },
+  {
+    "name": "Binance",
+    "hint": "binance-docs.github.io"
+  },
+  {
+    "name": "Paygent Connect",
+    "hint": "nmi.com/developers (underlying platform)"
+  },
+  {
+    "name": "iPayX",
+    "hint": "ipayx.ai/docs / github.com/Ipayx-stellar/mcp-fx-audit"
+  },
+  {
+    "name": "QuickBooks",
+    "hint": "developer.intuit.com"
+  },
+  {
+    "name": "Xero",
+    "hint": "developer.xero.com"
+  },
+  {
+    "name": "Brex",
+    "hint": "developer.brex.com"
+  },
+  {
+    "name": "Ramp",
+    "hint": "docs.ramp.com"
+  },
+  {
+    "name": "PitchBook",
+    "hint": "pitchbook.com (contact sales)"
+  },
+  {
+    "name": "NotebookLM",
+    "hint": "cloud.google.com/gemini (Enterprise)"
+  },
+  {
+    "name": "Otter.ai",
+    "hint": "help.otter.ai (MCP server docs)"
+  },
+  {
+    "name": "Fathom",
+    "hint": "fathom.video (developer docs)"
+  },
+  {
+    "name": "Consensus",
+    "hint": "consensus.app"
+  },
+  {
+    "name": "Reducto",
+    "hint": "reducto.ai/docs"
+  },
+  {
+    "name": "Devin",
+    "hint": "docs.devin.ai/work-with-devin/devin-mcp"
+  },
+  {
+    "name": "higgsfield",
+    "hint": "higgsfield.ai/cli"
+  },
+  {
+    "name": "Mermaid CLI",
+    "hint": "github.com/mermaid-js/mermaid-cli"
+  },
+  {
+    "name": "YouTube Transcript (transcriptapi.com)",
+    "hint": "transcriptapi.com"
+  },
+  {
+    "name": "Grain",
+    "hint": "grain.com (developer docs)"
+  }
+]
